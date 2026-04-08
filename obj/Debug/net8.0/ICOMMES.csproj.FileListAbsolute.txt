@@ -1,0 +1,14 @@
+C:\Users\Classtime.PC_6_213_18\Desktop\RUAD\C# PROJECT\ICOMMES\bin\Debug\net8.0\ICOMMES.exe
+C:\Users\Classtime.PC_6_213_18\Desktop\RUAD\C# PROJECT\ICOMMES\bin\Debug\net8.0\ICOMMES.deps.json
+C:\Users\Classtime.PC_6_213_18\Desktop\RUAD\C# PROJECT\ICOMMES\bin\Debug\net8.0\ICOMMES.runtimeconfig.json
+C:\Users\Classtime.PC_6_213_18\Desktop\RUAD\C# PROJECT\ICOMMES\bin\Debug\net8.0\ICOMMES.dll
+C:\Users\Classtime.PC_6_213_18\Desktop\RUAD\C# PROJECT\ICOMMES\bin\Debug\net8.0\ICOMMES.pdb
+C:\Users\Classtime.PC_6_213_18\Desktop\RUAD\C# PROJECT\ICOMMES\obj\Debug\net8.0\ICOMMES.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Classtime.PC_6_213_18\Desktop\RUAD\C# PROJECT\ICOMMES\obj\Debug\net8.0\ICOMMES.AssemblyInfoInputs.cache
+C:\Users\Classtime.PC_6_213_18\Desktop\RUAD\C# PROJECT\ICOMMES\obj\Debug\net8.0\ICOMMES.AssemblyInfo.cs
+C:\Users\Classtime.PC_6_213_18\Desktop\RUAD\C# PROJECT\ICOMMES\obj\Debug\net8.0\ICOMMES.csproj.CoreCompileInputs.cache
+C:\Users\Classtime.PC_6_213_18\Desktop\RUAD\C# PROJECT\ICOMMES\obj\Debug\net8.0\ICOMMES.dll
+C:\Users\Classtime.PC_6_213_18\Desktop\RUAD\C# PROJECT\ICOMMES\obj\Debug\net8.0\refint\ICOMMES.dll
+C:\Users\Classtime.PC_6_213_18\Desktop\RUAD\C# PROJECT\ICOMMES\obj\Debug\net8.0\ICOMMES.pdb
+C:\Users\Classtime.PC_6_213_18\Desktop\RUAD\C# PROJECT\ICOMMES\obj\Debug\net8.0\ICOMMES.genruntimeconfig.cache
+C:\Users\Classtime.PC_6_213_18\Desktop\RUAD\C# PROJECT\ICOMMES\obj\Debug\net8.0\ref\ICOMMES.dll
